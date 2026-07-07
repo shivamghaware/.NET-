@@ -1,0 +1,66 @@
+﻿<html>
+<head>
+	<title>Home Page</title>
+	<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+	<script src="~/lib/jquery/dist/js/jquery.min.js"></script>
+</head>
+<body>
+	<div class="container">
+		<table class="table table-responsive table-striped text-center">
+			<thead>
+				<tr>
+					<th>Employee List</th>
+				</tr>
+				<tr>
+					<th>
+						Id
+					</th>
+					<th>
+						Name
+					</th>
+					<th>
+						Address
+					</th>
+					<th>
+						Edit
+					</th>
+					<th>
+						Delete
+					</th>
+				</tr>
+			</thead>
+			<tbody>
+				@foreach (var item in Model)
+				{
+					<tr>
+						<td>
+							@item.Id
+						</td>
+						<td>
+							@item.Name
+						</td>
+						<td>
+							@item.Address
+						</td>
+						<td>
+							<a href="/home/edit/@item.Id" class="btn btn-warning">Edit</a>
+						</td>
+						<td>
+							<a href="/home/delete/@item.Id" class="btn btn-danger">Delete</a>
+						</td>
+					</tr>
+				}
+				
+				<tr>
+					<td colspan="5">
+						<a href="/home/create" class="btn btn-primary">Add An Employee</a>
+					</td>
+				</tr>
+			</tbody>
+		</table>
+	</div>
+</body>
+
+	
+</html>

@@ -1,0 +1,61 @@
+﻿@model labexammvc2.Models.Employee
+
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Home</title>
+	<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+</head>
+<body>
+	<div class="container">
+		<div class="text-center">
+			<h3>Insert An Employee</h3>
+		</div>
+
+		<hr />
+
+		<form action="/home/create" method="post">
+			<div class="table-responsive">
+				<table class="table table-bordered text-center">
+					<thead>
+						<tr>
+							<th>
+								<label for="name">Name:</label>
+							</th>
+							<th>
+								<input type="text" class="form-control" name="Name" value="@Model?.Name" />
+							</th>
+						</tr>
+						<tr>
+							<th>
+								<label for="address">Address:</label>
+							</th>
+							<th>
+								<input type="text" class="form-control" name="Address" value="@Model?.Address" />
+							</th>
+						</tr>
+						<tr>
+							<th colspan="2">
+								<button type="submit" class="btn btn-primary">Add</button>
+							</th>
+						</tr>
+
+						@if (ViewBag.ErrorMessage != null)
+						{
+							<tr>
+								<th colspan="2">
+									<div class="alert alert-danger">
+										<h5>@ViewBag.ErrorMessage</h5>
+									</div>
+								</th>
+							</tr>
+						}
+					</thead>
+				</table>
+			</div>
+		</form>
+	</div>
+</body>
+</html>

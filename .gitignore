@@ -1,0 +1,126 @@
+#################################################
+# Visual Studio / .NET
+#################################################
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache
+.vs/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+#################################################
+# .NET
+#################################################
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# NuGet
+packages/
+!**/packages/build/
+*.nupkg
+*.snupkg
+
+# Publish
+publish/
+wwwroot/lib/
+
+# Entity Framework
+*.dbmdl
+
+#################################################
+# Secrets
+#################################################
+
+appsettings.Development.json
+secrets.json
+.env
+.env.*
+
+#################################################
+# React / Node.js
+#################################################
+
+node_modules/
+
+# Package managers
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build folders
+build/
+dist/
+coverage/
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.svelte-kit/
+
+# Vite
+vite.svg
+
+#################################################
+# Environment
+#################################################
+
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+#################################################
+# OS Files
+#################################################
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#################################################
+# Temporary files
+#################################################
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.orig
+
+#################################################
+# Test Results
+#################################################
+
+TestResults/
+*.trx
+
+#################################################
+# JetBrains
+#################################################
+
+*.DotSettings.user

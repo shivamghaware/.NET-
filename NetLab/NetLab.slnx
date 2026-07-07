@@ -1,0 +1,21 @@
+<Solution>
+  <Project Path="000mvcdemo/000mvcdemo.csproj" Id="1a2ee598-7e37-468b-b020-0fad2fee4173" />
+  <Project Path="day111/day111.csproj" />
+  <Project Path="day112Math/day112.csproj" />
+  <Project Path="day311/day311.csproj" Id="ed891d19-d6b7-4a39-9bc4-2dccf1e4de3b" />
+  <Project Path="day321/day321.csproj" Id="efbad1b3-8b92-4887-bccb-b23f39a75f87" />
+  <Project Path="day330/day330.csproj" Id="55714e83-6567-453d-915c-9df883391cb8" />
+  <Project Path="day331/day331.csproj" Id="813b051e-5ce2-4ff3-9a6a-787c5ce3ccb0" />
+  <Project Path="day431/day431generics.csproj" Id="31344160-7ebb-44a4-9d61-74e2344f9574" />
+  <Project Path="day4assignment/day440assignmentm1m2.csproj" Id="d141d995-5d66-4a87-b9fa-8139d01cfbe4" />
+  <Project Path="day511/day511orm.csproj" Id="655c8fa9-5709-4032-80a6-a7e6f5a66b50" />
+  <Project Path="day512/day512orm.csproj" Id="fe6e51f4-c78f-47cd-9d42-192af0517fbe" />
+  <Project Path="day513/day513orm.csproj" Id="08b779bf-bad1-4a24-9924-a1ed4d556e85" />
+  <Project Path="day611features/day611features.csproj" Id="cd6b764c-fb58-44ac-a627-56cfea585b29" />
+  <Project Path="day7db/day7db.csproj" Id="1d01d02a-9cf8-4a47-bc4c-194361d3269c" />
+  <Project Path="daylabmcv++/daylabmcv++.csproj" Id="4727f5ca-50bd-46d4-87ad-b0554a4bdfe2" />
+  <Project Path="endmodule1/endmodule1.csproj" Id="af08d5fd-c2c1-41a3-9953-afbaa4ccd6c7" />
+  <Project Path="genericDelegates/day441genericDelegates.csproj" Id="c197e495-6ff5-4cb6-bc32-022f68b9db4c" />
+  <Project Path="labexammvc2/labexammvc2.csproj" Id="3a182866-860c-4652-8939-c84d6ae99a1b" />
+  <Project Path="MathsLib/MathsLib.csproj" Id="b9c0daa7-7921-48b9-9764-9a1601457229" />
+</Solution>
