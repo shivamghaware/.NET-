@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<title>Edit</title>
+	<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+</head>
+<body>
+	<div class="container">
+		<div class="text-center">
+			<h3>Edit Employee</h3>
+			<hr />
+			<a href="/home/index" class="btn btn-primary">Home</a>
+		</div>
+		<hr />
+		<div class="table table-responsive">
+			<form action="/home/edit" method="post">
+				<table class="table table-bordered text-center table-striped">
+					<tbody>
+						<tr>
+							<td>
+								Id:
+							</td>
+							<td>
+								<input type="number" name="Id" class="form-control" value="@Model?.Id" readonly />
+							</td>
+						</tr>
+						<tr>
+							<td>
+								Name:
+							</td>
+							<td>
+								<input type="text" name="Name" class="form-control" value="@Model?.Name" />
+							</td>
+						</tr>
+						<tr>
+							<td>
+								Address:
+							</td>
+							<td>
+								<input type="text" name="Address" class="form-control" value="@Model?.Address" />
+							</td>
+						</tr>
+						<tr>
+							<td>
+								Dob:
+							</td>
+							<td>
+								<input type="date" name="Dob" class="form-control" value="@Model?.Dob?.ToString("yyyy-MM-dd")" />
+							</td>
+						</tr>
+						<tr>
+							<td colspan="2">
+								<button type="submit" class="btn btn-warning">Edit</button>
+							</td>
+						</tr>
+						@if (ViewBag.errMsg != null)
+						{
+							<tr class="alert alert-danger">
+								<td colspan="2">
+									<h5>@ViewBag.errMsg</h5>
+								</td>
+							</tr>
+						}
+					</tbody>
+				</table>
+			</form>
+		</div>
+	</div>
+</body>
+</html>

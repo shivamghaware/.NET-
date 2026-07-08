@@ -17,5 +17,7 @@
   <Project Path="endmodule1/endmodule1.csproj" Id="af08d5fd-c2c1-41a3-9953-afbaa4ccd6c7" />
   <Project Path="genericDelegates/day441genericDelegates.csproj" Id="c197e495-6ff5-4cb6-bc32-022f68b9db4c" />
   <Project Path="labexammvc2/labexammvc2.csproj" Id="3a182866-860c-4652-8939-c84d6ae99a1b" />
+  <Project Path="labpractice2/labpractice2.csproj" Id="396824cc-9b79-4ec9-a6ab-d0493792fe06" />
   <Project Path="MathsLib/MathsLib.csproj" Id="b9c0daa7-7921-48b9-9764-9a1601457229" />
+  <Project Path="mock1/mock1.csproj" Id="21ddec4c-0ae1-44da-be6d-bf7ed2c2c1b3" />
 </Solution>

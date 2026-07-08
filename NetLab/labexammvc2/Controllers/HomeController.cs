@@ -8,10 +8,18 @@ namespace labexammvc2.Controllers
     {
         MyDbContext db = new MyDbContext();
 
-        [HttpGet]
+        //[HttpGet]
+        //public IActionResult Index()
+        //{
+        //    return View(db.Employees.ToList());
+        //}
+
+
         public IActionResult Index()
         {
-            return View(db.Employees.ToList());
+            // Fetching employees sorted by Name alphabetically
+            var employees = db.Employees.OrderBy(e => e.Name).ToList();
+            return View(employees);
         }
 
         [HttpGet]
@@ -77,6 +85,19 @@ namespace labexammvc2.Controllers
             return Redirect("/home/index");
         }
 
+
+        [Route("home/address/{nameTF}")]
+        public IActionResult Address(string nameTF)
+        {
+            var emps = db.Employees
+             .Where(emp =>
+                 !string.IsNullOrEmpty(emp.Name) &&
+                 !string.IsNullOrEmpty(nameTF) &&
+                 emp.Name.Contains(nameTF))
+             .ToList();
+
+            return View("Index",emps);
+        }
 
 
     }

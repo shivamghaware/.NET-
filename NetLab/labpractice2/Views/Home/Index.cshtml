@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<title>Home</title>
+	<link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<script src="~/lib/jquery/dist/jquery.min.js"></script>
+	<script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+</head>
+<body>
+    <div class="container">
+		<div class="text-center">
+			<h3>DashBoard</h3>
+			<hr />
+			<a href="/home/create" class="btn btn-primary">Add new Emp</a>
+			<br>
+			<a href="/home/name" class="btn btn-primary">Search By Name</a>
+			<br>
+			<a href="/home/SortByName" class="btn btn-primary">SortByName</a>
+			<br>
+			<a href="/home/SortByIdDesc" class="btn btn-primary">SortByIdDesc</a>
+
+		</div>
+		<hr />
+		<div class="table table-responsive">
+			<table class="table table-bordered text-center table-striped">
+				<thead>
+					<tr>
+						<td>ID</td>
+						<td>Name</td>
+						<td>Address</td>
+						<td>Dob</td>
+						<td>Edit</td>
+						<td>Remove</td>
+					</tr>
+				</thead>
+				<tbody>
+					@foreach (var item in Model)
+						{
+							<tr>
+								<td>@item.Id</td>
+							<td>@item.Name</td>
+							<td>@item.Address</td>
+							<td>@item.Dob</td>
+							<td>
+								<a href="/home/edit/@item.Id" class="btn btn-warning">Edit</a>
+							</td>
+							<td>
+								<a href="/home/remove/@item.Id" class="btn btn-danger">Remove</a>
+							</td>
+							</tr>
+						}
+				</tbody>
+			</table>
+		</div>
+    </div>
+</body>
+</html>
